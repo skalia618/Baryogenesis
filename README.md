@@ -1,6 +1,6 @@
 # Baryogenesis
 
-This repository contains all the code used to perform the calculations and generate the plots in arXiv:260X.XXXXX.  If you have any questions, please contact Saarik Kalia (skalia@uchicago.edu).
+This repository contains all the code used to perform the calculations and generate the plots in arXiv:2612.06401.  If you have any questions, please contact Saarik Kalia (skalia@uchicago.edu).
 
 This repository contains the following the code:
 
